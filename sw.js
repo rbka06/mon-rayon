@@ -1,5 +1,5 @@
 // Version du cache
-const CACHE = 'mon-rayon-v3';
+const CACHE = 'mon-rayon-v4';
 
 // Fichiers à conserver hors connexion
 const FILES = [
