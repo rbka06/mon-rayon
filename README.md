@@ -32,6 +32,7 @@ http://localhost:8000/
 | index.html | Structure et navigation du site |
 | style.css | Design, couleurs et mise en page |
 | app.js | Fonctionnalités, calculs et données |
+| comparaison.js | Recherche, comparaison des prix et optimisation des courses |
 | manifest.json | Configuration de l'application mobile |
 | sw.js | Cache et fonctionnement hors connexion |
 | icon.png | Icône 192 × 192 pixels |
@@ -42,13 +43,14 @@ http://localhost:8000/
 
 - Bibliothèque personnelle de produits
 - Comparaison des prix au kg, au litre ou par boîte
-- Gestion des supermarchés
 - Historique des prix
 - Scanner de tickets de caisse
 - Reconnaissance des étiquettes
 - Liste de courses
 - Ajout de photos personnelles
 - Importation et exportation des données
+- Optimisation des achats dans plusieurs supermarchés
+- Calcul des économies potentielles
 
 ## Technologies
 
